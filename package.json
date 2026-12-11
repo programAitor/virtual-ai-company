@@ -1,0 +1,8 @@
+{
+  "name": "oficina-virtual-agentes-ia",
+  "version": "1.0.0",
+  "description": "Oficina 3D donde agentes de IA se ven como muñecos animados. Simulación guiada, 0 tokens.",
+  "type": "module",
+  "scripts": { "start": "python3 -m http.server 8080", "test": "node test/smoke.mjs" },
+  "devDependencies": { "three": "0.128.0" }
+}
